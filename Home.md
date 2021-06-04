@@ -1,4 +1,4 @@
 # Avenger
 * Repositorio de avenger prueba de curso udemy
 
-[Intalación](Intalación)
+[Pasos para la instalación](Instalación)
